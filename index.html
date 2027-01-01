@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<meta http-equiv="Content-Security-Policy"
+content="default-src 'self'; script-src 'self'; style-src 'self';
+img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>LAMRO Mobile Alerts</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./icon-192.png">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<main>
+<header>
+<img src="./icon-192.png" alt="LAMRO">
+<div>
+<h1>LAMRO</h1>
+<p>Intelligent Trading Assistant</p>
+</div>
+</header>
+
+<section>
+<h2>Connection security</h2>
+<p id="security">Checking secure context...</p>
+<p id="status" role="status">Initializing...</p>
+</section>
+
+<section>
+<h2>Android device registration</h2>
+<p>Enable notifications for this device.</p>
+<button id="enable" disabled>Enable notifications</button>
+<button id="export" disabled>Export subscription securely</button>
+<p class="note">
+Subscription export contains private device registration information.
+Transfer it only to your authorized LAMRO laptop.
+</p>
+</section>
+
+<section>
+<h2>Configured alert categories</h2>
+<ul id="categories"></ul>
+<p class="note">
+Alert preferences will be controlled by the private LAMRO backend.
+</p>
+</section>
+
+<section>
+<button id="disable" class="danger" disabled>
+Disable mobile alerts
+</button>
+<p class="note">
+This disables notifications on this device only.
+Master Emergency OFF remains on the laptop.
+</p>
+</section>
+
+<footer>LAMRO | Advisory Only | Privacy First</footer>
+</main>
+</body>
+</html>
